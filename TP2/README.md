@@ -70,7 +70,13 @@ Shutter Island et Django Unchained ont la même note.
 
 ## Documentation Postman
 
-[Voir la documentation Postman](VOTRE_URL_POSTMAN)
+[Voir la documentation Postman]()
+J'ai créé la documentation de ma collection avec Postman.
+Cependant, je ne peux pas la publier car la limite de
+publication de Postman est atteinte.
+
+La documentation est disponible dans la collection Postman
+au format JSON.
 
 ## Sécurité
 
