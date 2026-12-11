@@ -68,15 +68,6 @@ def appel_api(url, tentatives=3):
     print("Echec: impossible d'obtenir une reponse valide.")
     return None
 
-
-# Exercice 5 : Tableau demande dans le TP.
-# Situation                  | Exception ou code                  | Reaction du script
-# Ressource introuvable      | HTTPError / 404                    | Afficher un message clair et renvoyer None
-# Serveur injoignable        | requests.exceptions.ConnectionError | Afficher une erreur reseau
-# Reponse trop lente         | requests.exceptions.Timeout        | Afficher un message de timeout
-# Erreur serveur             | Code 5xx                           | Reessayer avec attente 1s, 2s, 4s
-
-
 if __name__ == "__main__":
     tester_utilisateur_inexistant()
     print(get_user(999))
